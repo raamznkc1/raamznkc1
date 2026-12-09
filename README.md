@@ -21,7 +21,7 @@
 
 Computer Engineering student at **İzmir University of Economics**, based in İzmir, Türkiye.
 
-I build tools that solve problems I actually run into as a student: a GPA planner that reads your transcript and tells you what you need to graduate, and an internship radar that collects listings from all over Türkiye into one place. I enjoy taking a project end to end, from the backend and database to the UI, CI and deployment.
+Most of what I build starts with a problem I actually ran into as a student. A GPA planner that reads your transcript and tells you exactly what you need to graduate. An internship radar that scans job boards across Türkiye twice a day so I don't have to. A Java city simulation that began as a course assignment. I like owning the whole thing, from the database and the backend to the UI, the CI pipeline and the deploy, and I usually keep improving a project long after it first works.
 
 ```yaml
 name:      Ramazan Koç
