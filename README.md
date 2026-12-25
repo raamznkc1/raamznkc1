@@ -79,6 +79,15 @@ Collects internship listings across Türkiye into one place, scores them against
 ![Claude API](https://img.shields.io/badge/Claude_API-10B981?style=flat-square&logo=anthropic&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-10B981?style=flat-square&logo=githubactions&logoColor=white)
 
+### 📅 [Exam Scheduler (SE302)](https://github.com/raamznkc1/ExamScheduler)
+Desktop app that builds university exam timetables from CSV data. A backtracking algorithm assigns exams to time slots and classrooms with no student conflicts, no back-to-back exams and at most two exams a day; exams can also be moved by hand with the same checks. Includes four schedule views, CSV/PDF export and a Windows installer with its own Java runtime. 6-person team project.
+
+![Java](https://img.shields.io/badge/Java_21-10B981?style=flat-square&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-10B981?style=flat-square&logo=openjdk&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-10B981?style=flat-square&logo=sqlite&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-10B981?style=flat-square&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_5-10B981?style=flat-square&logo=junit5&logoColor=white)
+
 ### 🏙️ [City Simulation (SE116)](https://github.com/raamznkc1/SE116_Project)
 Object-oriented city simulation in Java: reads a map from a file into a grid of housing, commercial and industrial zones, roads and service buildings (power plants, water stations, hospitals, schools, police) and simulates how utilities and services reach each cell.
 
